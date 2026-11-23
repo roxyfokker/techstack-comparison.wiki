@@ -86,7 +86,3 @@ Ik kijk naar:
 - Aantal npm-downloads (indien van toepassing).
 - Kwaliteit en volledigheid van de documentatie.
 - Hoe snel ik zelf een oplossing kan vinden wanneer ik vastloop.
-
-
-
-[Testresultaten](Testplan/Tesresultaten)
