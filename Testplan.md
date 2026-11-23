@@ -1,17 +1,60 @@
-De tests
+# De tests
 
-1. Performance en UX Ik meet met Speedlify (Lighthouse). Elke pagina meet ik 10 keer per framework, omdat de scores steeds een beetje verschillen. Ik schrijf op: Performance, Accessibility, Best Practices, SEO, LCP, CLS en TBT. Daarna kijk ik naar het gemiddelde.
+## 1. Performance en UX
 
-2. Schaalbaarheid Ik gebruik Apache Benchmark (ab) om te kijken hoeveel bezoekers de site aankan. Ik test met 10, 50 en 100 gelijktijdige bezoekers. Ik kijk naar hoeveel requests per seconde het aankan, hoe snel de reactie is en of er requests mislukken. Ik test alleen mijn eigen sites.
+Ik meet met Speedlify (Lighthouse). Elke pagina meet ik 10 keer per framework, omdat de scores steeds een beetje kunnen verschillen. Ik noteer de volgende resultaten:
 
-3. DX (developer experience) Ik kijk hoe fijn het is om mee te werken. Ik tel het aantal packages (weinig is beter), de grootte van node_modules en de lines of code. Ik visualiseer de packages met npm.anvaka.com. Ook noteer ik hoe lang installeren en builden duurt.
+- Performance
+- Accessibility
+- Best Practices
+- SEO
+- LCP
+- CLS
+- TBT
 
-4. DRY Ik kijk hoe makkelijk ik herbruikbare components kan maken, bijvoorbeeld een card, header en footer. Hoeveel code moet ik herhalen, en in hoeveel bestanden moet ik iets aanpassen voor één wijziging?
+Daarna bereken ik het gemiddelde per framework om de resultaten te vergelijken.
 
-5. Browsers Ik test met Playwright of beide apps goed werken in Chromium, Firefox en WebKit.
+## 2. Schaalbaarheid
 
-6. SEO Ik kijk naar de Lighthouse SEO-score en of de HTML er al staat zonder JavaScript (bekijk de paginabron). Ik check ook title, meta description en headings.
+Ik gebruik Apache Benchmark (`ab`) om te testen hoeveel bezoekers de website aankan. Ik test met 10, 50 en 100 gelijktijdige bezoekers. Ik kijk naar:
 
-7. Bruikbaarheid Ik schrijf op welk framework het best past bij welk soort project (informatiesite, blog, webshop, app met accounts) en waarom.
+- Requests per seconde.
+- Gemiddelde reactietijd.
+- Aantal mislukte requests.
 
-8. Community en documentatie Ik vergelijk GitHub stars, laatste release, npm downloads en hoe goed de docs zijn. Ook noteer ik hoe snel ik zelf een oplossing vond als ik vastliep.
+Ik test uitsluitend mijn eigen websites.
+
+## 3. DX (Developer Experience)
+
+Ik onderzoek hoe prettig en eenvoudig het is om met de frameworks te werken. Ik vergelijk:
+
+- Het aantal packages (minder is beter).
+- De grootte van `node_modules`.
+- Het aantal regels code (LOC).
+- Installatietijd.
+- Buildtijd.
+
+Daarnaast visualiseer ik de gebruikte packages via [[npm.anvaka.com](https://npm.anvaka.com/)](https://npm.anvaka.com/).
+
+## 4. DRY (Don't Repeat Yourself)
+
+Ik onderzoek hoe eenvoudig het is om herbruikbare onderdelen te maken, zoals een card, header en footer.
+
+Ik let hierbij op:
+- Hoeveel code moet ik herhalen?
+- Hoe eenvoudig kan ik componenten hergebruiken?
+- In hoeveel bestanden moet ik iets aanpassen voor één wijziging?
+
+## 5. Browsercompatibiliteit
+
+Ik gebruik Playwright om te testen of beide websites goed werken in de volgende browsers:
+
+- Chromium
+- Firefox
+- WebKit
+
+Ik controleer of de pagina's correct worden weergegeven en of de belangrijkste functionaliteiten werken.
+
+## 6. SEO
+
+Ik onderzoek hoe goed de frameworks
