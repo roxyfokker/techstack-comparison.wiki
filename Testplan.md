@@ -57,4 +57,32 @@ Ik controleer of de pagina's correct worden weergegeven en of de belangrijkste f
 
 ## 6. SEO
 
-Ik onderzoek hoe goed de frameworks
+Ik onderzoek hoe goed de frameworks zoekmachineoptimalisatie ondersteunen. Ik kijk naar:
+
+- Lighthouse SEO-score.
+- Of de HTML-content beschikbaar is zonder JavaScript (via paginabron).
+- Aanwezigheid van een title en meta description.
+- Correct gebruik van headings en HTML-semantiek.
+
+## 7. Bruikbaarheid
+
+Ik onderzoek voor welke soorten projecten de frameworks het meest geschikt zijn. Denk hierbij aan:
+
+- Informatiewebsites.
+- Blogs.
+- Webshops.
+- Applicaties met gebruikersaccounts.
+
+Ik vergelijk de sterke en zwakke punten van ieder framework en bepaal welk type project er het beste bij past.
+
+## 8. Community en documentatie
+
+Ik vergelijk hoe groot en actief de community rondom de frameworks is en hoe makkelijk het is om informatie en oplossingen te vinden.
+
+Ik kijk naar:
+
+- GitHub stars.
+- Datum van de laatste release.
+- Aantal npm-downloads (indien van toepassing).
+- Kwaliteit en volledigheid van de documentatie.
+- Hoe snel ik zelf een oplossing kan vinden wanneer ik vastloop.
