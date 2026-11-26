@@ -63,3 +63,17 @@ ik heb de verschillende frameworks in anvaka gezet om te kijken naar de hoeveelh
 <img width="500" height="200" alt="Screenshot 2026-11-24 at 23-24-48 Visualization of npm dependencies" src="https://github.com/user-attachments/assets/4142ee50-3054-4ff6-8f3b-86dc07590e37" />
 
 <img width="500" height="200" alt="Screenshot 2026-11-24 at 23-25-13 Visualization of npm dependencies" src="https://github.com/user-attachments/assets/b8f688e9-c4b8-4e18-9652-900acdab2a14" />
+
+naar de map in terminal : 
+cd 
+npm install 
+npm ls --all --parseable | Measure-Object
+npm ls --all --parseable --omit=dev | Measure-Object
+
+als ik in de terminal het aantal npm dependencies laat tellen per framework kom ik op 
+next - 361 waarvan in productie meegaan 24
+svelte - 256 waarvan in productie meegaan 9
+11ty - 143 aarvan in productie meegaan 142
+hugo - 4 waarvan in productie meegaan 4
+
+
