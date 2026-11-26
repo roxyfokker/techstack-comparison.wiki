@@ -24,6 +24,8 @@ Ik gebruik Apache Benchmark (`ab`) om te testen hoeveel bezoekers de website aan
 
 Ik test uitsluitend mijn eigen websites.
 
+https://nowitsanurag.medium.com/stress-testing-using-apache-bench-ab-98a3f1312246
+
 ## 3. DX (Developer Experience)
 
 Ik onderzoek hoe prettig en eenvoudig het is om met de frameworks te werken. Ik vergelijk:
