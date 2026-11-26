@@ -5,6 +5,7 @@ Welcome to the techstack-comparison wiki!
 - [[Home]]
 - [[Logboek]]
 - [[Testplan]]
+- [[Testlogboek]]
 - [[Testresultaten]]
 - [[Argumentatieschema]]
 - [[Conclusie]]
