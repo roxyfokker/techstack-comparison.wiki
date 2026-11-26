@@ -101,6 +101,10 @@ Next.js supports modern browsers with zero configuration.
     Firefox 111+
     Safari 16.4+
 
+# schaalbaarheid
+https://www.youtube.com/watch?v=dfjX7fKSP7o
+getest met 10 users
+
 
 # SEO
 https://www.seobility.net/en/seocheck/check/?url=https%3A%2F%2Ftechstack-svelte-8nswdlssb-roxy-19f1.vercel.app%2F&mode=standard
