@@ -76,4 +76,11 @@ svelte - 256 waarvan in productie meegaan 9
 11ty - 143 aarvan in productie meegaan 142
 hugo - 4 waarvan in productie meegaan 4
 
+# Grootte van de node module 
+`(Get-ChildItem node_modules -Recurse -File | Measure-Object -Property Length -Sum).Sum / 1MB`
+
+svelte  - 274,848453521729 MB
+11ty - 65,7305097579956 MB
+hugo - 4,86532974243164 MB
+next - 425,691053390503 MB
 
