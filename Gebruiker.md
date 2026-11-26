@@ -1,4 +1,5 @@
 Korte samenvatting doelgroep
+
 De Nebula Explorer-website richt zich op studenten, wetenschappers, ruimtevaartliefhebbers en partners/sponsoren. De doelgroep heeft uiteenlopende technische kennis en digitale vaardigheden. Bezoekers gebruiken verschillende apparaten, voornamelijk smartphones, laptops en desktops, en hebben niet altijd een snelle of stabiele internetverbinding. De website moet daarom toegankelijk, gebruiksvriendelijk en performant zijn voor een brede groep gebruikers.
 Belangrijkste UX-aandachtspunten
 Van meest naar minst belangrijk:
