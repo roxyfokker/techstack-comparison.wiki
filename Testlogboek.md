@@ -46,6 +46,7 @@ daar kwma dit uit
 | TBT | 0 ms | 0 ms | | |
 | Weight | 230 kB | 185 kB | | |
 | Requests | 26 | 28 | | |
+| Lighthouse | 13.6.0 | 13.6.0 | | |
 
 ### Opmerkingen
 
