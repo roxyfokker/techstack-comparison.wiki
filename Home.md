@@ -4,6 +4,7 @@ Welcome to the techstack-comparison wiki!
 
 - [[Home]]
 - [[Logboek]]
+- [[logboek]]
 - [[Testresultaten]]
 - [[Argumentatieschema]]
 - [[Conclusie]]
