@@ -1,4 +1,5 @@
-1. performance 
+# 1. performance 
+
 om de performance te testen heb ik een framework-meeting repo gemaakt waarin ik met speedlify een test uitvoer 10x per framework brnach 
 daar heb ik dit stukje code / test voor gebruikt
 export default {
@@ -30,10 +31,28 @@ daar kwma dit uit
 
 <img width="1582" height="153" alt="image" src="https://github.com/user-attachments/assets/cc8b5340-2f23-489e-8d14-cae4e30121db" />
 
+## Performance & UX (Speedlify / Lighthouse)
+
+**Methode:** Speedlify, mobile, 10 runs per site. Gemeten op 26-11-2026.
+
+| Metriek | SvelteKit | 11ty | Hugo | React/Next |
+|---|---|---|---|---|
+| Performance | 100 | 100 | | |
+| Accessibility | 94 | 97 | | |
+| Best Practices | 96 | 92 | | |
+| SEO | 58 | 54 | | |
+| LCP | 922 ms | 906 ms | | |
+| CLS | 0,038 | 0,004 | | |
+| TBT | 0 ms | 0 ms | | |
+| Weight | 230 kB | 185 kB | | |
+| Requests | 26 | 28 | | |
+
+### Opmerkingen
+
+- SEO-scores zijn gemeten op Vercel-previewlinks (met `noindex`) en dus niet betrouwbaar voor de vergelijking.
 
 
-
-anvaka 
+# anvaka 
 ik heb de verschillende frameworks in anvaka gezet om te kijken naar de hoeveelheid dependencies ze hebben daar kwamen e volgende plaatjes uit 
 <img width="500" height="200" alt="Screenshot 2026-11-24 at 23-23-57 Visualization of npm dependencies" src="https://github.com/user-attachments/assets/d967e2db-0d28-4dd6-a8bb-cfbd3f8abb28" />
 
