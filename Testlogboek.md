@@ -84,3 +84,26 @@ svelte  - 274,848453521729 MB
 hugo - 4,86532974243164 MB
 next - 425,691053390503 MB
 
+# Browserondersteuning 
+
+svelte https://svelte.dev/docs/svelte/browser-support
+<img width="777" height="474" alt="image" src="https://github.com/user-attachments/assets/c2faa518-9157-4b7b-90b4-beec54234ce0" />
+<img width="766" height="255" alt="image" src="https://github.com/user-attachments/assets/19b15a1d-35fe-4dcd-b76b-003a068e8114" />
+
+11ty https://www.11ty.dev/docs/single-page-applications/
+If they can view HTML, they can view an Eleventy site.
+
+next https://nextjs.org/docs/architecture/supported-browsers
+Next.js supports modern browsers with zero configuration.
+
+    Chrome 111+
+    Edge 111+
+    Firefox 111+
+    Safari 16.4+
+
+
+# SEO
+https://www.seobility.net/en/seocheck/check/?url=https%3A%2F%2Ftechstack-svelte-8nswdlssb-roxy-19f1.vercel.app%2F&mode=standard
+
+<img width="1212" height="316" alt="image" src="https://github.com/user-attachments/assets/8b53def8-049b-45fc-ae58-3e0034a24013" />
+
