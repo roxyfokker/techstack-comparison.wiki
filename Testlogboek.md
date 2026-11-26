@@ -28,6 +28,7 @@ export default {
 };
 
 daar kwma dit uit 
+<img width="1585" height="378" alt="image" src="https://github.com/user-attachments/assets/1d772677-65a1-425f-8fab-301b99f0c424" />
 
 <img width="1582" height="153" alt="image" src="https://github.com/user-attachments/assets/cc8b5340-2f23-489e-8d14-cae4e30121db" />
 
